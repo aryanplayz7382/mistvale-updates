@@ -1,0 +1,3 @@
+Mistvale Content Patch v3
+- Updated splash screen: USE HEADPHONES FOR BETTER EXPERIENCE (watermark removed).
+- Includes verified SHA-256 integrity metadata.

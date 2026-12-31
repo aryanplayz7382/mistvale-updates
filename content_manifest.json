@@ -1,12 +1,17 @@
 {
-  "content_version": 2,
-  "base_url": "https://raw.githubusercontent.com/aryanplayz7382/mistvale-updates/main/patches/v2",
-  "notes": "Tiny asset-only test patch for verifying Mistvale content update channel",
+  "content_version": 3,
+  "base_url": "https://raw.githubusercontent.com/aryanplayz7382/mistvale-updates/main/patches/v3",
+  "notes": "Updated headphones splash (USE HEADPHONES FOR BETTER EXPERIENCE, watermark removed)",
   "files": [
     {
+      "path": "ui/headphones.jpg",
+      "sha256": "12a5c55fe0e7f24faf1e3db9814862265a4eb06ccbaffed347a0af7294d7d97f",
+      "size": 55860
+    },
+    {
       "path": "updates/patch_notes.txt",
-      "sha256": "e57db3b5cee850580d0e72f21acb77221bd5c97d578607ed52d0bc000a5ebbf9",
-      "size": 167
+      "sha256": "e29337acc72e581b1135b0a3e5e4500dd10cb4b888202236a31cc40d576ff371",
+      "size": 157
     }
   ]
 }

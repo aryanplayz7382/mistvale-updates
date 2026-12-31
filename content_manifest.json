@@ -1,0 +1,12 @@
+{
+  "content_version": 2,
+  "base_url": "https://raw.githubusercontent.com/aryanplayz7382/mistvale-updates/main/patches/v2",
+  "notes": "Tiny asset-only test patch for verifying Mistvale content update channel",
+  "files": [
+    {
+      "path": "updates/patch_notes.txt",
+      "sha256": "e57db3b5cee850580d0e72f21acb77221bd5c97d578607ed52d0bc000a5ebbf9",
+      "size": 167
+    }
+  ]
+}

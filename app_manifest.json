@@ -1,0 +1,8 @@
+{
+  "version_code": 2,
+  "version_name": "0.2",
+  "apk_url": "https://github.com/aryanplayz7382/mistvale-updates/releases/latest/download/Mistvale-release.apk",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "size": 1,
+  "release_notes": "Baseline v0.2 build with Multiplayer BACK fix, dark-teal native input, and live update endpoints."
+}

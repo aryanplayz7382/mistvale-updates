@@ -1,0 +1,3 @@
+Mistvale Content Patch v2 (Update System Test)
+- Asset-channel patch payload verified by SHA-256.
+- Compiled UI/input fixes ship natively in APK v0.2 (versionCode 2).

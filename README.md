@@ -1,2 +1,3 @@
-# mistvale-updates
-Public content patch manifests and app update metadata for Mistvale (no source code).
+# Mistvale Public Updates
+
+Public HTTPS manifests & small content patches only. Game source remains private.

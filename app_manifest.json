@@ -1,8 +1,8 @@
 {
-  "version_code": 2,
-  "version_name": "0.2",
-  "apk_url": "https://github.com/aryanplayz7382/mistvale-updates/releases/latest/download/Mistvale-release.apk",
-  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
-  "size": 1,
-  "release_notes": "Baseline v0.2 build with Multiplayer BACK fix, dark-teal native input, and live update endpoints."
+  "version_code": 4,
+  "version_name": "0.4",
+  "apk_url": "https://github.com/aryanplayz7382/mistvale-updates/releases/download/v0.4/Mistvale-release.apk",
+  "sha256": "bd7ae611123e37622d00c68033cf4a73f2b224e1954fdba6e11c670535d29030",
+  "size": 65230244,
+  "release_notes": "v0.4: Music Volume slider (0-100%), first-person center dot crosshair, clean headphones splash, permanent release signing."
 }
